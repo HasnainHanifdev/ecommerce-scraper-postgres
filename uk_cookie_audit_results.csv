@@ -1,0 +1,40 @@
+URL,CMP Detected,Total Cookies,Tracking Requests,Status,Screenshot
+https://www.asda.com,onetrust,18,1,Baseline,screenshots/asda.com_before.png
+https://www.asda.com,onetrust,29,1,EXECUTED,screenshots/asda.com_after.png
+https://www.tesco.com,unknown,1,0,Baseline,screenshots/tesco.com_before.png
+https://www.tesco.com,unknown,N/A,N/A,FLAGGED FOR MANUAL MAPPING,screenshots/tesco.com_failed.png
+https://www.sainsburys.co.uk,unknown,2,0,Baseline,screenshots/sainsburys.co.uk_before.png
+https://www.sainsburys.co.uk,unknown,N/A,N/A,FLAGGED FOR MANUAL MAPPING,screenshots/sainsburys.co.uk_failed.png
+https://www.boots.com,unknown,4,0,Baseline,screenshots/boots.com_before.png
+https://www.boots.com,unknown,N/A,N/A,FLAGGED FOR MANUAL MAPPING,screenshots/boots.com_failed.png
+https://www.britishairways.com,unknown,1,0,Baseline,screenshots/britishairways.com_before.png
+https://www.britishairways.com,unknown,N/A,N/A,FLAGGED FOR MANUAL MAPPING,screenshots/britishairways.com_failed.png
+https://www.theguardian.com,sourcepoint,7,0,Baseline,screenshots/theguardian.com_before.png
+https://www.theguardian.com,sourcepoint,N/A,N/A,FLAGGED FOR MANUAL MAPPING,screenshots/theguardian.com_failed.png
+https://www.independent.co.uk,unknown,65,14,Baseline,screenshots/independent.co.uk_before.png
+https://www.independent.co.uk,unknown,257,46,EXECUTED,screenshots/independent.co.uk_after.png
+https://www.mirror.co.uk,unknown,1,0,Baseline,screenshots/mirror.co.uk_before.png
+https://www.mirror.co.uk,unknown,328,69,EXECUTED,screenshots/mirror.co.uk_after.png
+https://www.argos.co.uk,unknown,9,0,Baseline,screenshots/argos.co.uk_before.png
+https://www.argos.co.uk,unknown,N/A,N/A,FLAGGED FOR MANUAL MAPPING,screenshots/argos.co.uk_failed.png
+https://www.currys.co.uk,onetrust,16,4,Baseline,screenshots/currys.co.uk_before.png
+https://www.currys.co.uk,onetrust,20,4,EXECUTED,screenshots/currys.co.uk_after.png
+https://www.hm.com,unknown,2,0,Baseline,screenshots/hm.com_before.png
+https://www.hm.com,unknown,N/A,N/A,FLAGGED FOR MANUAL MAPPING,screenshots/hm.com_failed.png
+https://www.nhs.uk,unknown,3,0,Baseline,screenshots/nhs.uk_before.png
+https://www.nhs.uk,unknown,3,0,EXECUTED,screenshots/nhs.uk_after.png
+https://www.gov.uk,unknown,1,0,Baseline,screenshots/gov.uk_before.png
+https://www.gov.uk,unknown,2,0,EXECUTED,screenshots/gov.uk_after.png
+https://www.bbc.co.uk,unknown,3,0,Baseline,screenshots/bbc.co.uk_before.png
+https://www.bbc.co.uk,unknown,158,33,EXECUTED,screenshots/bbc.co.uk_after.png
+https://www.sky.com,sourcepoint,11,1,Baseline,screenshots/sky.com_before.png
+https://www.sky.com,sourcepoint,11,1,EXECUTED,screenshots/sky.com_after.png
+https://www.channel4.com,unknown,14,0,Baseline,screenshots/channel4.com_before.png
+https://www.channel4.com,unknown,16,0,EXECUTED,screenshots/channel4.com_after.png
+https://www.marksandspencer.com,onetrust,22,0,Baseline,screenshots/marksandspencer.com_before.png
+https://www.marksandspencer.com,onetrust,38,0,EXECUTED,screenshots/marksandspencer.com_after.png
+https://www.johnlewis.com,ERROR,N/A,N/A,BLOCKED BY ANTI-BOT/IP,N/A
+https://www.next.co.uk,unknown,3,0,Baseline,screenshots/next.co.uk_before.png
+https://www.next.co.uk,unknown,N/A,N/A,FLAGGED FOR MANUAL MAPPING,screenshots/next.co.uk_failed.png
+https://www.ikea.com/gb/en/,unknown,11,0,Baseline,screenshots/ikea.com_gb_en__before.png
+https://www.ikea.com/gb/en/,unknown,11,0,EXECUTED,screenshots/ikea.com_gb_en__after.png
